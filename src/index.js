@@ -1,8 +1,8 @@
-function MyArray() {
+function MyArray(...items) {
     this.length = 0;
 
-    for(let i = 0; i < arguments.length; i++) {
-        this[i] = arguments[i];
+    for(let i = 0; i < items.length; i++) {
+        this[i] = items[i];
         this.length++;
     }
 }
